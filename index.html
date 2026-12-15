@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Бумажка магазин канставар</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="header">
+        <a class="logo" href="#home"><span class="logo-icon">✶</span> бумажка<span class="logo-dot">.</span></a>
+        <nav class="nav" id="mainNav">
+            <a href="#catalog">Каталог</a>
+            <a href="#about">О нас</a>
+            <a href="#delivery">Доставка</a>
+        </nav>
+        <button class="cart-button" id="cartButton" type="button">
+            🛒
+            <span id="cartCount">0</span>
+        </button>
+        <button class="menu-toggle" id="menuToggle" type="button">
+            ☰
+        </button>
+    </header>
+    <main>
+        <section class="hero" id="home">
+            <div class="hero-copy">
+                <p class="eyebrow"><span class="eyebrow-dot"></span>МАЛЕНЬКИЕ ВЕЩИ - БОЛЬШИЕ ИДЕИ</p>
+                <h1 class="hero-title">Вдохновение <br> начинается<br> <em>здесь</em></h1>
+                <p class="hero-description">Качественные и полезные канцтовары для учёбы, работы и творчества. Собирай
+                    свои илеи по одной странице.</p>
+                <div class="hero-actions">
+                    <a href="#catalog" class="button button-dark">Выбрать товары <span>↗</span></a>
+                    <span class="hero-note">5000 s'om</span>
+                </div>
+                <div class="hero-stats">
+                    <div>
+                        <div><strong>120+</strong><span> товаров</span></div>
+                        <div><strong>4.5/5</strong><span>оценка покупателей</span></div>
+                        <div><strong>1 день</strong><span>Быстрая доставка</span></div>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-art">
+                <!-- <div class="sun"></div>
+                <div class="art-label" label-top>MAKE IT <br>HAPPEN ◆</div>
+                <div class="pencil pencil-one"></div>
+                <div class="pencil pencil-two"></div>
+                <div class="notebook">
+                    <div class="notebook-rings"></div>
+                    <div class="notebook-title">ideas<br><span>start here.</span></div>
+                    <div class="notebook-scribble">〰 * 〰</div>
+                </div>
+                <div class="marker"></div>
+                <div class="sticky-notes">one thing<br>at a time <b>♡</b></div>
+                <div class="art-label label-bottom">ПЛАНИРУЙ<br>С УДОВОЛЬСТВИЕМ</div>
+                <div class="tiny-star star-one">⁕</div>
+                <div class="tiny-star star-two">◆</div> -->
+                <img src="pictures/photo_2026-10-27_19-15-43.jpg" alt="" width="600px">
+            </div>
+        </section>
+        <section class="benefits">
+            <div>
+                <span class="benefit-icon">✎</span><span><b>Для любых идей</b><small>Учёба, офис и хобби<small><span>
+            </div>
+            <div>
+                <span class="benefit-icon">♡</span><span><b>Выбрано с заботой</b><small>Качество в каждой
+                        детали<small></span>
+            </div>
+            <div>
+                <span class="benefit-icon">↗</span><span><b>Удобная доставка</b><small>По Ташкенту и
+                        регионам<small></span>
+            </div>
+        </section>
+        <section class="catalog section" id="catalog">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">НАШ МАГАЗИН</p>
+                    <h2>Найди своё <em>вдохновение</em></h2>
+                </div>
+                <p>все чтобы записывать планы, <br>учиться новому и творить.</p>
+            </div>
+            
+            <div class="catalog-tools">
+                <div class="filters" id="filters">
+                    <button class="filter active" date-category="все" type="button">Все товары</button>
+                    <button class="filter" date-category="письмо" type="button">Письмо</button>
+                    <button class="filter" date-category="Бумага" type="button">Бумага</button>
+                    <button class="filter" date-category="Организация" type="button">Организация</button>
+                    <button class="filter" date-category="Творчество" type="button">Творчество</button>
+                </div>
+                <label class="search-box"><span>🔍</span><input type="text" id="searchInput" placeholder="Найти товар..."></label>
+            </div>
+            <div class="product-grid" id="productGrid"></div>
+            <p class="empty-message" id="emptyMessage" hidden>Ничего не найдено. . .</p>
+        </section>
+        <section class="promo section" id="about">
+            <div class="promo-shape">
+                ✶
+            </div>
+            <div>
+                <p class="eyebrow">НЕБОЛЬШОЙ БОНУС</p>
+                <h2>Новые идеи<br>любят <em>порядок.</em></h2>
+                <p>Собери набор для учёбы или работы – и пусть всё нужное будет под рукой.</p>
+            </div>
+            <a class="button button-light" href="#catalog">
+                Собрать набор <span>↗</span>
+            </a>
+        </section>
+        <section class="delivery section" id="delivery">
+            <div>
+                <p class="eyebrow">ПРОСТО И УДОБНО</p>
+                <h2>От корзины<br>до твоего <em>стола.</em></h2>
+            </div>
+            <div class="delivery-steps">
+                <div><span>01</span><b>Выбери</b>
+                    <p>Добавь любимые товары в корзину.</p>
+                </div>
+                <div><span>02</span><b>Оформи</b>
+                    <p>Проверь список и сумму заказа.</p>
+                </div>
+                <div><span>03</span><b>Получай</b>
+                    <p>Мы свяжемся с тобой для доставки.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="footer">
+        <a class="logo" href="#home">
+            <span class="logo-icon">
+                ✶
+            </span>
+            бумажка
+            <span class="logo-dot">
+                .
+                <span>
+                    <a>
+                        <p>Место, где начинаются хорошие идеи.</p>
+                        <span>© 2026 Бумажка</span>
+                    </a>
+                </span>
+            </span>
+        </a>
+    </footer>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <div class="cart-overlay" id="cartOverlay" hidden>
+        <div class="cart-panel" role="dialog" aria-modal="true" aria-labelledby="cartTitle">
+            <div class="cart-heading"><h2 id="cartTitle">Твоя корзина</h2><button id="closeCart" class="close-button" type="button"
+                    aria-label="Закрыть корзину">&times;</button>
+            </div>
+             <div id="cartItems" class="cart-items"></div>
+             <div class="cart-total"><span>Итого</span><strong id="cartTotal">0 сум</strong></div>
+                <button class="button button-dark checkout-button" id="checkoutButton" type="button">Оформить заказ<span>&rarr;</span></button>
+             <p class="cart-hint">Демонстрационный сайт: заказ не отправляется.</p>
+        </div>
+    </div>
+
+
+</body>
+
+<script src="script.js"></script>
+
+</html>
